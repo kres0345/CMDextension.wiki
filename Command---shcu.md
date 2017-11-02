@@ -16,6 +16,8 @@ or
 
 `shcu "Fellout 4.exe" "C:\Users\PeterPorker\Desktop\Fellout 4.lnk"`
 
+.
 
 Command-line ready:
+
 `shcu "" ".lnk"`
