@@ -1,10 +1,10 @@
-the shcu command is currently [WIP](https://www.urbandictionary.com/define.php?term=wip).
+The shcu command is currently [WIP](https://www.urbandictionary.com/define.php?term=wip).
 
 **sh**ort-**cu**t = **shcu**  (Create an [issue](https://github.com/kres0345/CMDextension/issues) if you have a better name).
 
 .
 
-**Planned use:**
+**Use:**
 
 `shcu(.bat) {location of program/folder(input)} {location of lnk file(output)}`
 
