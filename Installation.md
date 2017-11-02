@@ -1,0 +1,1 @@
+You can install this by pasting all the files from [Commands](https://github.com/kres0345/CMDextension/tree/master/Commands) into "C:\Windows\System32" but if you don't feel safe, then use [setup.bat](https://github.com/kres0345/CMDextension/blob/master/setup.bat). More to come
