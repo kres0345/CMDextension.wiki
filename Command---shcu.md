@@ -4,10 +4,14 @@ the shcu command is currently [WIP](https://www.urbandictionary.com/define.php?t
 
 .
 
-Planned use:
+**Planned use:**
 
-shcu(.bat) {location of program/folder(input)} {location of lnk file(output)}
+`shcu(.bat) {location of program/folder(input)} {location of lnk file(output)}`
 
-Example:
+**Example:**
 
-shcu "C:\Users\PeterPorker\games" "C:\Users\PeterPorker\Desktop\games.lnk"
+`shcu "C:\Users\PeterPorker\games" "C:\Users\PeterPorker\Desktop\games.lnk"`
+
+or
+
+`shcu "Fellout 4.exe" "C:\Users\PeterPorker\Desktop\Fellout 4.lnk"`
