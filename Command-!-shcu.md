@@ -1,6 +1,6 @@
 The shcu command is currently [WIP](https://www.urbandictionary.com/define.php?term=wip).
 
-**sh**ort-**cu**t = **shcu**  (Create an [issue](https://github.com/kres0345/CMDextension/issues) if you have a better name).
+**sh**ort-**cu**t = **shcu**  (Create an [issue](https://github.com/kres0345/CMDextension/issues) if you have a better name). I am thinking of renaming it to **SHOR**.
 
 .
 
